@@ -2,3 +2,6 @@
 14/12 - Criando o header.
 15/12 - continuação do header
 18/12 - Criando area2
+22/12 - Criado area3/4
+23/12 - Criado area5, footer
+23/12 - Criado a responsiidade
